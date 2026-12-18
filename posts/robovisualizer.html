@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F1EEE7">
+  <title>RoboVisualizer | Ziwen Zhang</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="wordmark" href="../index.html#about">Ziwen Zhang<span aria-hidden="true">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-links" hidden>
+        <span>Menu</span><span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="navigation-links">
+        <li><a href="../index.html#about">About me</a></li>
+        <li><a href="../index.html#publications">Experience</a></li>
+        <li><a href="../blog.html" aria-current="true">Blog</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page-content journal" id="main-content" tabindex="-1">
+    <article class="essay">
+      <header>
+        <h1>RoboVisualizer</h1>
+        <time datetime="2026-12-17">December 17, 2026</time>
+      </header>
+      <p>If you are a student who didn't major in robotics, getting into embodied AI for the first time can leave you totally clueless about the robotic arm sitting right in front of you. You don't even know where to start learning. Getting a chance to actually take a robotic arm apart and study what's inside is super rare, even in a lab or at a company. Same thing happened to me when I first got into robotics. So I figured I'd build a robovisualizer that shows the internal structure of different robotic arms. <a href="https://zzwwayne.github.io/robovisualizer/" target="_blank" rel="noopener noreferrer">Try RoboVisualizer</a></p>
+
+      <figure>
+        <a class="demo-preview" href="https://zzwwayne.github.io/robovisualizer/" target="_blank" rel="noopener noreferrer" aria-label="Launch RoboVisualizer in a new tab">
+          <img src="./robovisualizer/overview.png" width="1440" height="900" alt="The Lite 6 in the center of the viewer, with the assembly tree on the left and the Inspector on the right.">
+          <span>Launch Interactive Demo</span>
+        </a>
+      </figure>
+
+      <p>That’s the 3D model in the middle. Over on the far left, you can see how the arm’s joints and links fit together in the URDF tree. Say you’re curious about the elbow. Click it and the details pop up on the right. You can keep clicking your way through the joint, right down to the individual parts of the motor. Oh, and if you’re wondering how all those parts move together, just hit Play.</p>
+
+      <figure>
+        <a href="./robovisualizer/exploded.png">
+          <img src="./robovisualizer/exploded.png" width="1440" height="900" loading="lazy" alt="The elbow opened up to show the individual components of a typical motor and gear reducer.">
+        </a>
+      </figure>
+      <figure>
+        <a href="./robovisualizer/planetary.png">
+          <img src="./robovisualizer/planetary.png" width="1440" height="900" loading="lazy" alt="The motion view of a planetary gear set with the Play button below it.">
+        </a>
+      </figure>
+      <footer><a href="../blog.html">Back to Blog</a></footer>
+    </article>
+  </main>
+
+  <footer class="site-footer container"><p>© 2026 Ziwen Zhang</p></footer>
+</body>
+</html>

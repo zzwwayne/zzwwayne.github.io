@@ -3,8 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F1EEE7">
   <title>Blog | Ziwen Zhang</title>
   <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
 </head>
-<body></body>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="wordmark" href="./index.html#about">Ziwen Zhang<span aria-hidden="true">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-links" hidden>
+        <span>Menu</span><span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="navigation-links">
+        <li><a href="./index.html#about">About me</a></li>
+        <li><a href="./index.html#publications">Experience</a></li>
+        <li><a href="./blog.html" aria-current="page">Blog</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page-content journal" id="main-content" tabindex="-1">
+    <h1 class="journal-heading">Blog</h1>
+    <!-- 新文章放在列表开头。复制 li 并更新链接、封面、标题及日期。 -->
+    <ul class="post-grid">
+      <li>
+        <a class="post-link" href="./posts/robovisualizer.html">
+          <div class="post-cover"><img src="./posts/robovisualizer/overview.png" width="1440" height="900" alt=""></div>
+          <h2><span>RoboVisualizer</span></h2>
+          <time datetime="2026-12-17">December 17, 2026</time>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer container"><p>© 2026 Ziwen Zhang</p></footer>
+</body>
 </html>
