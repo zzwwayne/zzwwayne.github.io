@@ -225,7 +225,6 @@ section > h2, .section-heading { margin-bottom: 25px; }
   margin: 0;
 }
 /* 相邻两行共享错位留白，阅读顺序与 HTML、键盘顺序一致。 */
-.post-grid li:only-child { grid-column: 1 / -1; width: min(100%, 680px); justify-self: center; }
 .post-grid li:nth-child(even) { margin-top: var(--offset); }
 .post-grid li:nth-child(even):not(:last-child) { margin-bottom: calc(-1 * var(--offset)); }
 .post-link { display: block; }
